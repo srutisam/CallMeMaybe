@@ -1,0 +1,20 @@
+name: call_me_maybe_flutter
+description: A mental health voice companion
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  speech_to_text: ^7.0.0
+  flutter_tts: ^3.6.3
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
